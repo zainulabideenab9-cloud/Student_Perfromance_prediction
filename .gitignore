@@ -3,4 +3,8 @@ venv/
 .vscode/
 ml_project.egg-info
 logs
-src\__pycache__\
+__pycache__/
+.venv/
+artifacts/*
+!artifacts/student_model.joblib
+.streamlit/secrets.toml
