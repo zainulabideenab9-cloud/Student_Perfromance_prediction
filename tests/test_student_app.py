@@ -43,9 +43,11 @@ class PredictionTests(unittest.TestCase):
         start = app.metric[0].value
         app.slider[0].set_value(95).run()
         self.assertNotEqual(app.metric[0].value, start)
-        app.sidebar.radio[0].set_value("Batch scoring").run()
+        app.segmented_control(key="app_view").set_value("Batch scoring").run()
         self.assertFalse(app.exception)
         self.assertEqual(len(app.get("file_uploader")), 1)
-        app.sidebar.radio[0].set_value("Model performance").run()
+        app.segmented_control(key="app_view").set_value("Model performance").run()
         self.assertFalse(app.exception)
         self.assertEqual(len(app.metric), 4)
+        app.segmented_control(key="app_view").set_value("Single estimate").run()
+        self.assertEqual(app.slider[0].value, 95)

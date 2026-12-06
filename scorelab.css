@@ -1,0 +1,180 @@
+.stMain .block-container {
+    max-width: 73rem;
+    padding-top: 3.75rem;
+    padding-bottom: 2.5rem;
+}
+
+.st-key-scorelab_nav {
+    padding-bottom: .5rem;
+}
+
+.scorelab-brand {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    color: #182923;
+    font-size: 1.2rem;
+    font-weight: 750;
+    letter-spacing: -.035em;
+    white-space: nowrap;
+}
+
+.scorelab-brand span {
+    display: grid;
+    width: 2.15rem;
+    height: 2.15rem;
+    place-items: center;
+    border-radius: .65rem;
+    background: #d9f78e;
+    color: #193a30;
+    font: 700 1.24rem/1 Georgia, serif;
+}
+
+.scorelab-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    min-height: 15rem;
+    align-items: center;
+    border-radius: 1.4rem;
+    padding: clamp(1.4rem, 4vw, 3.5rem);
+    background: #15362e;
+    color: #faf9ed;
+}
+
+.scorelab-hero-copy {
+    z-index: 1;
+    max-width: 40rem;
+    width: 70%;
+    min-width: min(100%, 25rem);
+}
+
+.scorelab-hero h1 {
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.35rem, 5.5vw, 4rem);
+    font-weight: 400;
+    letter-spacing: -.058em;
+    line-height: 1.02;
+}
+
+.scorelab-hero p {
+    margin: .95rem 0 0;
+    max-width: 33rem;
+    color: #d5e7db;
+    font-size: clamp(.94rem, 1.6vw, 1.07rem);
+    line-height: 1.55;
+}
+
+.scorelab-hero-art {
+    position: absolute;
+    right: 2.85rem;
+    bottom: -1.4rem;
+    z-index: -1;
+    display: flex;
+    width: clamp(13rem, 27vw, 23rem);
+    height: 90%;
+    align-items: flex-end;
+    gap: .55rem;
+    transform: skewY(-12deg);
+    background: repeating-linear-gradient(
+        to top, transparent 0, transparent 33px, #b8dbad23 33px, #b8dbad23 34px
+    );
+}
+
+.scorelab-hero-art i {
+    flex: 1;
+    height: var(--column-height);
+    border: 1px solid #e6ffb465;
+    border-radius: .7rem .7rem 0 0;
+    background: linear-gradient(180deg, #d9f78ec4, #d9f78e0a);
+}
+
+.scorelab-hero-art i:nth-child(1) { --column-height: 29%; }
+.scorelab-hero-art i:nth-child(2) { --column-height: 46%; }
+.scorelab-hero-art i:nth-child(3) { --column-height: 60%; }
+.scorelab-hero-art i:nth-child(4) { --column-height: 51%; }
+.scorelab-hero-art i:nth-child(5) { --column-height: 83%; }
+
+.st-key-assessment_card, .st-key-estimate_card, .st-key-template_card,
+.st-key-upload_card, .st-key-batch_results, .st-key-comparison_card, .st-key-group_card {
+    border-color: #d9e3d8;
+    border-radius: 1.13rem;
+    background: #fefef9;
+    padding: clamp(1rem, 2.5vw, 1.65rem);
+}
+
+.st-key-estimate_card {
+    min-height: 20rem;
+    background: #e9f3df;
+}
+
+.st-key-estimate_card [data-testid="stMetricValue"] {
+    color: #15362e;
+    font-size: clamp(2.5rem, 5.2vw, 4.65rem);
+    font-weight: 650;
+    letter-spacing: -.075em;
+    line-height: 1.12;
+    font-variant-numeric: tabular-nums;
+}
+
+.estimate-scale {
+    margin: 1rem .45rem .4rem;
+}
+
+.estimate-track {
+    position: relative;
+    height: .64rem;
+    border-radius: 1rem;
+    background: #cadbc7;
+}
+
+.estimate-band {
+    position: absolute;
+    inset: 0 calc(100% - var(--high)) 0 var(--low);
+    border-radius: 1rem;
+    background: #59916e;
+}
+
+.estimate-dot {
+    position: absolute;
+    top: 50%;
+    left: var(--score);
+    width: 1.17rem;
+    height: 1.17rem;
+    transform: translate(-50%, -50%);
+    border: 3px solid #e9f3df;
+    border-radius: 50%;
+    background: #15362e;
+    box-shadow: 0 0 0 1px #15362e;
+}
+
+.estimate-axis {
+    display: flex;
+    justify-content: space-between;
+    margin-top: .6rem;
+    color: #40584b;
+    font-size: .76rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.st-key-performance_metrics [data-testid="stMetric"] {
+    border-color: #d9e3d8;
+    background-color: #fefef9;
+}
+
+.st-key-performance_metrics [data-testid="stMetricValue"] {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.04em;
+}
+
+@media (max-width: 760px) {
+    .stMain .block-container { padding-top: 3rem; }
+    .scorelab-hero { min-height: 12rem; }
+    .scorelab-hero-copy { width: 100%; }
+    .scorelab-hero-art { right: .85rem; bottom: -2.7rem; opacity: .22; }
+    .st-key-estimate_card { min-height: auto; }
+}

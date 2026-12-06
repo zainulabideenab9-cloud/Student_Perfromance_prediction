@@ -7,7 +7,9 @@ gatherUsageStats = false
 
 [theme]
 base = "light"
-primaryColor = "#12685F"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#EFF5F3"
-textColor = "#14272D"
+primaryColor = "#16644D"
+backgroundColor = "#F6F6EE"
+secondaryBackgroundColor = "#EAF0E3"
+textColor = "#182923"
+borderColor = "#D9E3D8"
+baseRadius = "0.7rem"
